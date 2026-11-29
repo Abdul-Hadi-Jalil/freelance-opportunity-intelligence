@@ -22,6 +22,31 @@ flowchart LR
     A -.-> N
 ```
 
+## Architecture diagrams
+
+### System architecture
+
+![System architecture](docs/diagrams/01-system-architecture.svg)
+
+<sub>High-resolution PNG: [docs/diagrams/01-system-architecture.png](docs/diagrams/01-system-architecture.png)</sub>
+
+## Code samples
+
+The [`src/`](src) folder contains **sanitized excerpts** of the production code: core framework modules only. Client names are replaced with generic placeholders (`ClientA`, `Company`, `Product`), and credentials, endpoints, identifiers, client configurations and data are removed. The full source is kept in a private repository under the client agreement.
+
+```text
+src/categorize_skills.py
+src/generate_proposals.py
+src/gsheet_matcher.py
+src/requirements.txt
+src/run_health.py
+src/run_hourly.sh
+src/setup.sh
+src/slack_audit.py
+src/upwork_detail_scraper.py
+src/upwork_search_scraper.py
+```
+
 ## Technology
 
 Python · Selenium · Turso/libSQL · Google Sheets API · Slack webhooks · LLM APIs · Linux scheduling · Structured health monitoring

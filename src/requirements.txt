@@ -1,0 +1,7 @@
+# Upwork search scraper dependencies (validated 2026-08)
+# pip install -r requirements.txt
+undetected-chromedriver==3.5.5
+selenium==4.47.0
+libsql-client==0.3.1
+python-dotenv==1.2.2
+cryptography==45.0.6
